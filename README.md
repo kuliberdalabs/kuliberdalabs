@@ -5,13 +5,21 @@
   </picture>
 </p>
 
-Kuliberda Labs is a one-person consultancy in Kraków, run by Dawid Kuliberda. I build AI agents and n8n automations for Polish service firms. The agent prepares the drafts and keeps track of deadlines. A person at the firm approves what goes out.
+Kuliberda Labs is an independent AI systems engineering practice in Kraków, Poland, run by Dawid Kuliberda. I build AI agent systems, deterministic verification gates, and back-office workflow automations for Polish businesses. The agent prepares drafts, runs checks, and tracks deadlines; a person at the firm approves consequential actions.
 
 Po polsku: oferta i kontakt na [kuliberda.ai](https://kuliberda.ai).
 
-## n8n workflow templates
+## Selected repositories
 
-14 templates, each accepted through n8n's human review and published on [n8n Creators](https://n8n.io/creators/klabs/). Source for all of them lives in [n8n-sme-workflows](https://github.com/kuliberdalabs/n8n-sme-workflows).
+| Repository | What it does | Verification |
+|---|---|---|
+| [onemanarmy-ai-agents](https://github.com/kuliberdalabs/onemanarmy-ai-agents) | Operating rules, acceptance gates with negative controls, sandboxed permission tiers, and recorded worker evaluations. | 319 unit tests and 6 shell pitfall reproducers (Python 3.11+, stdlib only), plus behavioral tier hold-tests. |
+| [n8n-sme-workflows](https://github.com/kuliberdalabs/n8n-sme-workflows) | Back-office workflow templates for SMEs: invoicing, bank reconciliation, KSeF e-invoicing exceptions, lead intake, and SLA tracking. | 14 templates accepted through human review on [n8n Creators](https://n8n.io/creators/klabs/), hardened across [19 closed issues](https://github.com/kuliberdalabs/n8n-sme-workflows/issues?q=is%3Aissue+is%3Aclosed). |
+| [honestcv-job-match](https://github.com/kuliberdalabs/honestcv-job-match) | Local job-offer matching and a deterministic claims ledger that flags unsupported statements in tailored CVs and cover letters. | 1,017 test cases, CI across Linux, macOS, and Windows; local execution, zero model calls. |
+| [brand-writing-os](https://github.com/kuliberdalabs/brand-writing-os) | Portable Agent Skill combining brand voice guidelines with a factual claims ledger and a mechanical copy scanner (English and Polish packs). | Dependency-free Python scanner and skill validator with reproducible before/after fixtures. |
+
+<details>
+<summary>All 14 accepted n8n Creators workflow templates (live listings and source)</summary>
 
 **Finance**
 
@@ -25,24 +33,22 @@ Po polsku: oferta i kontakt na [kuliberda.ai](https://kuliberda.ai).
 - `01` Lead intake: qualifies and routes inbound leads. [n8n](https://n8n.io/workflows/17741-qualify-and-route-consulting-leads-with-openai-airtable-and-gmail/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/01-lead-intake)
 - `08` Client onboarding saga: coordinates a multi-step onboarding. [n8n](https://n8n.io/workflows/18626-coordinate-client-onboarding-sagas-via-webhook-data-tables-and-gmail/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/08-client-onboarding-saga)
 - `09` Booking lifecycle: replay-safe kickoff bookings in Google Calendar. [n8n](https://n8n.io/workflows/18741-create-replay-safe-client-kickoff-bookings-with-google-calendar-gmail-and-data-tables/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/09-booking-lifecycle)
-- `11` Quote and offer: fixed-price quotes that go out after approval. [n8n](https://n8n.io/workflows/18873-send-fixed-price-client-quotes-with-approvals-using-gmail-and-data-tables/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/11-quote-offer)
+- `11` Quote and offer: fixed-price quotes with automatic delivery for eligible requests and human review for exceptions. [n8n](https://n8n.io/workflows/18873-send-fixed-price-client-quotes-with-approvals-using-gmail-and-data-tables/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/11-quote-offer)
 - `12` Client report: prepares report drafts in Gmail for review. [n8n](https://n8n.io/workflows/19006-create-replay-safe-client-report-gmail-drafts-with-webhooks-and-data-tables/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/12-client-report-engine)
 
 **Operations**
 
-- `03` Document intake: classifies and files inbound documents. [n8n](https://n8n.io/workflows/18351-classify-and-file-inbound-documents-with-gpt-4o-mini-and-gmail/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/03-document-intake)
+- `03` Document intake: classifies inbound documents and records target archive paths. [n8n](https://n8n.io/workflows/18351-classify-and-file-inbound-documents-with-gpt-4o-mini-and-gmail/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/03-document-intake)
 - `04` Support triage: sorts tickets and drafts replies for a person to check. [n8n](https://n8n.io/workflows/17988-triage-support-tickets-and-draft-safe-replies-with-openai-gmail-and-data-tables/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/04-support-triage)
 - `05` Ops digest: a daily digest plus alerts on items left open too long. [n8n](https://n8n.io/workflows/18148-send-daily-ops-digests-and-age-based-anomaly-alerts-with-openai-and-gmail/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/05-ops-digest-alert)
 - `10` Order status: order tracking with email alerts. [n8n](https://n8n.io/workflows/18823-track-secure-order-status-and-email-alerts-with-webhooks-gmail-and-data-tables/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/10-order-status-tracker)
 - `13` Complaint SLA: tracks complaint deadlines and escalations. [n8n](https://n8n.io/workflows/19315-track-complaint-slas-and-escalation-alerts-with-gmail-and-data-tables/) · [source](https://github.com/kuliberdalabs/n8n-sme-workflows/tree/main/workflows/13-complaint-sla-intake)
 
-Hardening work is tracked in the [closed issues](https://github.com/kuliberdalabs/n8n-sme-workflows/issues?q=is%3Aissue+is%3Aclosed): replay-safe webhooks, compare-and-set stop-on-paid, fail-closed persistence, outbox emails.
+</details>
 
-## Also open source
+## Additional tooling
 
-**[brand-writing-os](https://github.com/kuliberdalabs/brand-writing-os)**: evidence-first brand writing and claim auditing for AI agents.
-
-Video tooling: [ffmpeg-reel-montage](https://github.com/kuliberdalabs/ffmpeg-reel-montage) · [remotion-shorts-templates](https://github.com/kuliberdalabs/remotion-shorts-templates) · [video-agent-skills](https://github.com/kuliberdalabs/video-agent-skills)
+- **[video-agent-skills](https://github.com/kuliberdalabs/video-agent-skills)**: video inspection, scene and transition analysis, and render quality-control checks for FFmpeg workflows.
 
 ---
 
