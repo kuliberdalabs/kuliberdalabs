@@ -1,13 +1,28 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img alt="kuliberda/labs. You decide. The agent prepares and keeps watch. A workflow trace runs webhook, dedupe, draft, human gate, send, with the human gate highlighted." src="assets/hero-light.svg" width="100%">
+    <img alt="Kuliberda Labs. Systems engineering for AI agents. Deterministic gates, local ML, human control. Trace: context, local / edge, verify gate, human gate, ship." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
-Kuliberda Labs is an independent AI systems engineering practice in Kraków, Poland, run by Dawid Kuliberda. I build AI agent systems, deterministic verification gates, and back-office workflow automations for Polish businesses. The agent prepares drafts, runs checks, and tracks deadlines; a person at the firm approves consequential actions.
+<p>
+  <a href="https://kuliberda.ai"><strong>kuliberda.ai</strong></a> ·
+  <a href="https://www.youtube.com/@KuliberdaLabs"><strong>YouTube</strong></a> ·
+  <a href="https://www.linkedin.com/in/dawid-kuliberda"><strong>LinkedIn</strong></a> ·
+  <a href="https://substack.com/@kuliberda"><strong>Substack</strong></a> ·
+  Kraków, Poland
+</p>
 
-Po polsku: oferta i kontakt na [kuliberda.ai](https://kuliberda.ai).
+**Kuliberda Labs** is an independent AI systems and local ML engineering studio in Kraków, Poland, led by **Dawid Kuliberda**. We build production agent harnesses, deterministic verification gates, local Apple Silicon model pipelines, and hardened back-office automations for Polish businesses. Agents prepare drafts, run checks, and track deadlines; a person at the firm approves consequential actions.
+
+Po polsku: wdrożenia i kontakt na [kuliberda.ai](https://kuliberda.ai), materiały wideo na [YouTube (@KuliberdaLabs)](https://www.youtube.com/@KuliberdaLabs) oraz eseje techniczno-biznesowe na [Substacku](https://substack.com/@kuliberda).
+
+## Engineering focus
+
+- **Deterministic agent harnesses and verification gates**: layered operating rules, sandboxed permission tiers, acceptance checks with negative controls, and crash-safe execution loops.
+- **Local ML on Apple Silicon and Polish B2B benchmarks**: Mixture-of-Experts quantization, LoRA adapter fusion, and reproducible evaluation suites for Polish legal, finance, and PII-redaction workloads.
+- **Truthful AI and mechanical quality scanners**: source-linked factual claims ledgers and zero-API-cost linters for copy, tailored documents, and FFmpeg video renders.
+- **Hardened back-office workflows**: idempotent invoicing, bank reconciliation, Polish KSeF e-invoicing exception handling, and human-gated approvals.
 
 ## Selected repositories
 
@@ -54,4 +69,4 @@ Po polsku: oferta i kontakt na [kuliberda.ai](https://kuliberda.ai).
 
 <img src="assets/OpenAI_Select_Partner_Badge.svg" alt="OpenAI Select Partner" width="120" align="right">
 
-[kuliberda.ai](https://kuliberda.ai) · [LinkedIn](https://www.linkedin.com/in/dawid-kuliberda) · Kraków, Poland
+[kuliberda.ai](https://kuliberda.ai) · [YouTube](https://www.youtube.com/@KuliberdaLabs) · [LinkedIn](https://www.linkedin.com/in/dawid-kuliberda) · [Substack](https://substack.com/@kuliberda) · Kraków, Poland
